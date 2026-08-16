@@ -1,0 +1,11 @@
+.DS_Store
+build/
+DerivedData/
+*.xcarchive
+*.dmg
+*.zip
+
+# Xcode user state
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint

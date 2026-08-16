@@ -1,10 +1,3 @@
-//
-//  MacCleanerApp.swift
-//  MacCleaner
-//
-//  Created by Ali Rizwan on 16/08/2026.
-//
-
 import SwiftUI
 
 @main
@@ -12,6 +5,16 @@ struct MacCleanerApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
+        }
+        .defaultSize(width: 900, height: 700)
+        .windowResizability(.contentMinSize)
+        .commands {
+            // A cleaner has no documents, so the default New/Open group is noise.
+            CommandGroup(replacing: .newItem) { }
+        }
+
+        Settings {
+            SettingsView()
         }
     }
 }
